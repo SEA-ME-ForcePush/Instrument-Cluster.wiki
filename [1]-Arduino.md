@@ -15,7 +15,7 @@ Arduino serves as middleware in our instrument cluster project. It performs two 
 
 ## Project Structure
 
-[Insert link to project structure diagram here]
+[here](https://github.com/SEA-ME-ForcePush/Instrument-Cluster?tab=readme-ov-file#-flowchart)
 
 ## Connection and Explanation
 
